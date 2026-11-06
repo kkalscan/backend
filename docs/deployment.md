@@ -4,7 +4,7 @@
 |------|----------|
 | Версия | 1.0 |
 | Дата | 2026-06-14 |
-| Хост | `91.207.75.72` (butov6101.hlab.kz) |
+| Хост | `mcp.antonbutov.com` (`206.223.250.251`), каталог `/opt/kkalscan` |
 | Порт | **8080** |
 
 ---
@@ -83,7 +83,7 @@ Production: **GitHub Secrets** → `scripts/generate-env.sh` → `.env` на с�
 ## 5. Healthcheck
 
 - Docker: `GET /health`
-- Ручной: `curl http://91.207.75.72:8080/health`
+- Ручной: `curl https://kkalscanpay.antonbutov.com/health`
 
 ---
 

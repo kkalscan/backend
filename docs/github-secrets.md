@@ -11,7 +11,7 @@
 
 | Secret | Описание | Пример |
 |--------|----------|--------|
-| `DEPLOY_HOST` | IP сервера | `91.207.75.72` |
+| `DEPLOY_HOST` | IP сервера | `206.223.250.251` (`mcp.antonbutov.com`) |
 | `DEPLOY_USER` | SSH-пользователь | `ubuntu` |
 | `DEPLOY_SSH_KEY` | Приватный SSH-ключ (PEM) | `-----BEGIN OPENSSH…` |
 | `JWT_SECRET` | HS256, ≥32 символов | `openssl rand -base64 32` |
@@ -29,7 +29,7 @@
 | `OPENROUTER_API_KEY` | Secret (опционально) | Нужен только при `openrouter` |
 | `OPENROUTER_MODEL` | Secret | `google/gemini-2.5-flash` — vision-модель |
 | `OPENROUTER_BASE_URL` | Secret | `https://openrouter.ai/api/v1` |
-| `OPENROUTER_APP_URL` | Secret | `http://91.207.75.72:8080` |
+| `OPENROUTER_APP_URL` | Secret | `https://kkalscanpay.antonbutov.com` |
 | `OPENROUTER_APP_NAME` | Secret | `KkalScan` |
 | `VISION_MONTHLY_BUDGET_RUB` | Secret | `5000` |
 | `VISION_COST_PER_REQUEST_RUB` | Secret | `1` |
