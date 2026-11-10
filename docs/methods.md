@@ -356,7 +356,7 @@ suspend fun createTochkaPayment(
 ```
 
 - Insert `payments` status=pending
-- `tochkaClient.createPayment(19900 kopecks, metadata device_id)`
+- `tochkaClient.createPayment(40000 kopecks, metadata device_id)`
 - Return payment_url
 
 ### `handleTochkaWebhook`

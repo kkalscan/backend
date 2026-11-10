@@ -125,7 +125,7 @@ Index: `(device_id, created_at)`, `(user_id, created_at)`
 | `device_id` | UUID FK | |
 | `user_id` | UUID FK NULL | |
 | `tochka_payment_id` | VARCHAR | |
-| `amount_kopecks` | INT | 19900 |
+| `amount_kopecks` | INT | 40000 |
 | `tariff` | VARCHAR | pro_monthly_199 |
 | `status` | VARCHAR | pending/paid/failed |
 | `created_at` | TIMESTAMP | |

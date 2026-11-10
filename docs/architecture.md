@@ -136,7 +136,7 @@ interface VisionClient {
 | `POST /api/v1/payments/tochka/create` | internal / pay page |
 | `POST /api/v1/payments/tochka/webhook` | Точка (подпись webhook) |
 
-Metadata платежа: `device_id`, tariff `pro_monthly_199`, amount `19900` kopecks.
+Metadata платежа: `device_id`, tariff `pro_monthly_199`, amount `40000` kopecks.
 
 ---
 
