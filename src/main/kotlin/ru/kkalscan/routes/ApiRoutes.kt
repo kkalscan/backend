@@ -98,7 +98,7 @@ fun Application.configureRouting(module: AppModule) {
                 multipart.forEachPart { part ->
                     when (part) {
                         is PartData.FileItem -> if (part.name == "photo") {
-                            photoBytes = part.streamProvider().readBytes()
+                            photoBytes = readPartFileBytes(part)
                         }
                         is PartData.FormItem -> when (part.name) {
                             "timezone_offset_minutes" -> tzOffset = part.value.toIntOrNull() ?: tzOffset
@@ -444,7 +444,7 @@ fun Application.configureRouting(module: AppModule) {
                             "description" -> description = part.value
                         }
                         is PartData.FileItem -> if (part.name == "screenshot") {
-                            screenshots.add(part.streamProvider().readBytes())
+                            screenshots.add(readPartFileBytes(part))
                         }
                         else -> Unit
                     }
