@@ -14,10 +14,10 @@ object AppConfig {
     val visionCostPerIntentRub: Int = System.getenv("VISION_COST_PER_INTENT_RUB")?.toIntOrNull() ?: 1
 
     val openRouterApiKey: String = System.getenv("OPENROUTER_API_KEY").orEmpty().trim()
-    /** Must exist on https://openrouter.ai/models — `google/gemini-2.0-flash-001` was removed. */
+    /** Must exist on https://openrouter.ai/models — Gemini 2.0/2.5 Flash ids were removed. */
     val openRouterModel: String = normalizeOpenRouterModel(
         System.getenv("OPENROUTER_MODEL")?.trim().takeUnless { it.isNullOrBlank() }
-            ?: "google/gemini-2.5-flash",
+            ?: "google/gemini-3.5-flash-lite",
     )
     val openRouterBaseUrl: String = System.getenv("OPENROUTER_BASE_URL")?.trim().takeUnless { it.isNullOrBlank() }
         ?: "https://openrouter.ai/api/v1"
@@ -88,6 +88,7 @@ internal fun normalizeOpenRouterModel(model: String): String =
     when (model) {
         "google/gemini-2.0-flash-001",
         "google/gemini-2.0-flash-exp:free",
-        -> "google/gemini-2.5-flash"
+        "google/gemini-2.5-flash",
+        -> "google/gemini-3.5-flash-lite"
         else -> model
     }

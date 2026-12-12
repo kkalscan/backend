@@ -13,7 +13,7 @@ JWT_TTL_SECONDS=${JWT_TTL_SECONDS:-2592000}
 # Vision: openrouter when key is set (real food recognition); stub for offline dev.
 VISION_PROVIDER=${VISION_PROVIDER:-$([ -n "${OPENROUTER_API_KEY:-}" ] && echo openrouter || echo stub)}
 OPENROUTER_API_KEY=${OPENROUTER_API_KEY:-}
-OPENROUTER_MODEL=${OPENROUTER_MODEL:-google/gemini-2.5-flash}
+OPENROUTER_MODEL=${OPENROUTER_MODEL:-google/gemini-3.5-flash-lite}
 OPENROUTER_BASE_URL=${OPENROUTER_BASE_URL:-https://openrouter.ai/api/v1}
 OPENROUTER_APP_URL=${OPENROUTER_APP_URL:-https://kkalscanpay.antonbutov.com}
 OPENROUTER_APP_NAME=${OPENROUTER_APP_NAME:-KkalScan}

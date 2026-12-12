@@ -27,7 +27,7 @@
 |------------|----------|----------|
 | `VISION_PROVIDER` | `generate-env.sh` | Захардкожено `stub` |
 | `OPENROUTER_API_KEY` | Secret (опционально) | Нужен только при `openrouter` |
-| `OPENROUTER_MODEL` | Secret | `google/gemini-2.5-flash` — vision-модель |
+| `OPENROUTER_MODEL` | Secret | `google/gemini-3.5-flash-lite` — vision-модель |
 | `OPENROUTER_BASE_URL` | Secret | `https://openrouter.ai/api/v1` |
 | `OPENROUTER_APP_URL` | Secret | `https://kkalscanpay.antonbutov.com` |
 | `OPENROUTER_APP_NAME` | Secret | `KkalScan` |
@@ -37,9 +37,10 @@
 **Смена модели:** поменяй только `OPENROUTER_MODEL`, код не трогаем.
 
 Примеры моделей:
-- `google/gemini-2.5-flash` — рекомендуется (vision, дёшево)
+- `google/gemini-3.5-flash-lite` — рекомендуется (vision, дёшево)
 - `openai/gpt-4o-mini` — альтернатива
 - ~~`google/gemini-2.0-flash-001`~~ — **удалена** с OpenRouter, не использовать
+- ~~`google/gemini-2.5-flash`~~ — **удалена** с OpenRouter 1 декабря 2026; код сам переводит её на `google/gemini-3.5-flash-lite`
 
 `GEMINI_API_KEY` / `OPENAI_API_KEY` **не используются** — всё через OpenRouter.
 
