@@ -14,7 +14,7 @@ FREE_SCANS_PER_DAY = 3
 AD_BONUS_SCANS     = 2
 AD_BONUS_MAX_PER_DAY = 1   # флаг bonus_granted
 PRO_TARIFF         = pro_monthly_199
-PRO_PRICE_RUB      = 400
+PRO_PRICE_RUB      = 700
 ```
 
 ---

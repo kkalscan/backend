@@ -19,7 +19,7 @@ object TariffCatalog {
         TariffOffer(
             id = MONTHLY_ID,
             title = "KkalScan Pro — месяц",
-            priceKopecks = 40_000,
+            priceKopecks = 70_000,
             durationDays = 30,
         ),
         TariffOffer(
